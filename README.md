@@ -17,26 +17,32 @@
 
 ## Локальный запуск
 
-1. Установите зависимости:
+1. Создайте виртуальное окружение:
+```bash    
+python -m venv .venv
+.\.venv\Scripts\activate
+```
+
+2. Установите зависимости:
 
 ```bash
 poetry install
 ```
 
-2. Подготовьте переменные окружения:
+3. Подготовьте переменные окружения:
 
 ```bash
 cp .env.example .env
 cp .env.test.example .env.test
 ```
 
-3. Примените миграции:
+4. Примените миграции:
 
 ```bash
 alembic upgrade head
 ```
 
-4. Запустите API:
+5. Запустите API:
 
 ```bash
 python -m src.main
